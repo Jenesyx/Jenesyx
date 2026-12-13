@@ -1,47 +1,12 @@
 {
   "username": "Jenesyx",
-  "generated_at": "2026-12-12T22:05:43+00:00",
+  "generated_at": "2026-12-13T21:28:12+00:00",
   "range": {
-    "from": "2025-12-07",
-    "to": "2026-12-12"
+    "from": "2025-12-14",
+    "to": "2026-12-13"
   },
-  "total": 1331,
+  "total": 1332,
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1859,19 +1824,24 @@
     },
     {
       "date": "2026-12-12",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-13",
       "count": 0,
       "level": 0
     }
   ],
   "stats": {
-    "current_streak": 120,
-    "longest_streak": 120,
+    "current_streak": 121,
+    "longest_streak": 121,
     "best_day": {
       "date": "2026-10-22",
       "count": 68
     },
-    "active_days": 202,
-    "daily_average": 3.59,
+    "active_days": 203,
+    "daily_average": 3.65,
     "monthly": {
       "2025-12": 15,
       "2026-01": 31,
@@ -1885,7 +1855,7 @@
       "2026-09": 139,
       "2026-10": 301,
       "2026-11": 301,
-      "2026-12": 98
+      "2026-12": 99
     }
   }
 }
